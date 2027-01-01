@@ -32,8 +32,8 @@
     "better-sqlite3": "^13.2.0",
     "csv-parse": "^7.0.3",
     "dotenv": "^18.0.10",
-    "hono": "^4.13.23",
-    "puppeteer": "^25.19.0"
+    "hono": "^5.0.6",
+    "puppeteer": "^26.3.0"
   },
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.11",
